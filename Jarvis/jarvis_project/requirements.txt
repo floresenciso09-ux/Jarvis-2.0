@@ -1,0 +1,7 @@
+python-dotenv
+openai
+requests
+httpx
+pydantic
+pytest
+cryptography
